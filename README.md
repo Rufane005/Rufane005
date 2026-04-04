@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**Rufane005/Rufane005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Rufana 👋
+A beginner Java developer exploring backend development.
+### Tech Stack
+**Languages**-Java, Python, C++
+**Tools**-Github, Intellij idea
+### Current Focus 
+Improving my Java skills, learning backend development, and working on small projects
+### Contact
+-Email: mikayilovarufan@gmail.com
+-Linkedln:https://www.linkedin.com/in/rufane-mikayilova-574a04396?utm_source=share_via&utm_content=profile&utm_medium=member_android
